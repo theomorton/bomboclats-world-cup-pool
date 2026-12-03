@@ -1,7 +1,7 @@
 window.POOL_SCHEDULE_META = {
-  dateKey: "20261201",
-  dateLabel: "Tuesday, December 1",
-  lastUpdated: "December 1, 2026 at 8:36 PM EST from ESPN.",
+  dateKey: "20261202",
+  dateLabel: "Wednesday, December 2",
+  lastUpdated: "December 2, 2026 at 7:02 PM EST from ESPN.",
   source: "ESPN FIFA World Cup scoreboard"
 };
 
