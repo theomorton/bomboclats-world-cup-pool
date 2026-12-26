@@ -1,5 +1,5 @@
 window.POOL_RESULTS_META = {
-  lastUpdated: "December 26, 2026 at 12:02 AM EST from ESPN. Latest match: Spain 1-0 Argentina.",
+  lastUpdated: "December 26, 2026 at 7:37 AM EST from ESPN. Latest match: Spain 1-0 Argentina.",
   source: "ESPN FIFA World Cup scoreboard"
 };
 
