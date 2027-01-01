@@ -1,5 +1,5 @@
 window.POOL_RESULTS_META = {
-  lastUpdated: "January 1, 2027 at 11:30 AM EST from ESPN. Latest match: Spain 1-0 Argentina.",
+  lastUpdated: "January 1, 2027 at 5:36 PM EST from ESPN. Latest match: Spain 1-0 Argentina.",
   source: "ESPN FIFA World Cup scoreboard"
 };
 
